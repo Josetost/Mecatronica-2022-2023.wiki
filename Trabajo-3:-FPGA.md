@@ -1,0 +1,1 @@
+Esta placa, al igual que todas las FPGA's, nos permite crear circuitos digitales, para usarla hemos hecho uso del programa IceStudio y para aprender de manera muy basica a usarla simplemente ha bastado con los retos que haciamos en clase, tales como encender leds de la placa o mandar sonidos a un modulo de sonido.

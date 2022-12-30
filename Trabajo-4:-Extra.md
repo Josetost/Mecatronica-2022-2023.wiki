@@ -10,7 +10,8 @@ Para empezar hice uso de la aplicacion blender, enseñada años atras, para crea
 
 Para crear esta animación tuve que exportar el modelo de FreeCad a blender con la extendion .stl, posteriormente fue redimensionarlo, añadirle unas pinturas, añadir la iluminación y por ultimo renderizar la imagen para que de una vuelta 360 al rededor de nuestro robot. Por problemas de tiempo, me olvide de poner una pintura un poco más vistosa, como por ejemplo metálica, que le hubiera dado un toque muy bueno a la animación, puesto que los rayos de luz se reflejarían y quedaría mucho más espectacular, como en este proyecto de hace unos años: 
 
-![ezgif com-gif-maker](https://user-images.githubusercontent.com/73531592/210096193-85bfe2f8-d4e8-4d79-9058-8bcf67358538.gif)
-
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73531592/210096193-85bfe2f8-d4e8-4d79-9058-8bcf67358538.gif" alt="animated" />
+</p>
 
 Pero como he mencionado anteriormente, al incluir esta pintura el tiempo de renderizado se elevaba mucho y no disponía de tanto tiempo.

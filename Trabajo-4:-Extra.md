@@ -14,4 +14,3 @@ https://user-images.githubusercontent.com/73531592/210095900-9fa2f56d-2cb3-498e-
 
 
 
-Pero como he mencionado anteriormente, al incluir esta pintura el tiempo de renderizado se elevaba mucho y no disponía de tanto tiempo.
